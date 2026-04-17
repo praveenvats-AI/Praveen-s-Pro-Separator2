@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", "Roboto Mono", monospace;
+  
+  --color-brand-bg: #E0F7FA;
+  --color-brand-card: #FFFFFF;
+  --color-brand-border: #B2EBF2;
+  --color-brand-ink: #004D40;
+  --color-brand-secondary: #4DB6AC;
+  --color-brand-accent: #00B8D4;
+}
+
+@layer base {
+  body {
+    background: linear-gradient(135deg, #E0F7FA 0%, #E1F5FE 100%);
+    @apply text-brand-ink font-sans;
+  }
+}
+
+@layer components {
+  .ice-gradient {
+    background: linear-gradient(135deg, #00B8D4 0%, #0091EA 100%);
+  }
+  .ice-glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+}
